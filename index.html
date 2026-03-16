@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eid Collaboration - Last War</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+    <style>
+      body {
+        background: linear-gradient(135deg, #0f5132 0%, #1a4731 100%);
+        background-attachment: fixed;
+        font-family: "Poppins", sans-serif;
+        color: #fff;
+        min-height: 100vh;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 25px;
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      }
+      .nav-pills .nav-link {
+        color: #fff;
+        border-radius: 50px;
+        padding: 10px 25px;
+        margin: 0 5px;
+        transition: 0.3s;
+      }
+      .nav-pills .nav-link.active {
+        background-color: #ffc107;
+        color: #000;
+        font-weight: 600;
+      }
+      .btn-download {
+        background: #ffc107;
+        color: #000;
+        font-weight: 600;
+        border-radius: 50px;
+        border: none;
+        transition: transform 0.2s;
+      }
+      .btn-download:hover {
+        transform: scale(1.05);
+        background: #e5ad06;
+      }
+      .avatar-img {
+        max-width: 100%;
+        border-radius: 20px;
+        border: 5px solid rgba(255, 255, 255, 0.1);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="text-center py-5">
+      <h1 class="fw-bold">🌙 Eid Collaboration</h1>
+      <p class="lead">Last War: Survival Game</p>
+    </header>
+
+    <main class="container mb-5">
+      <div class="row justify-content-center">
+        <div class="col-md-10 col-lg-8">
+          <ul class="nav nav-pills mb-4 justify-content-center" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link active"
+                id="tab-mooncute"
+                data-bs-toggle="pill"
+                data-bs-target="#content-mooncute"
+                type="button"
+                role="tab"
+              >
+                Versi Mooncute
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="tab-deco"
+                data-bs-toggle="pill"
+                data-bs-target="#content-deco"
+                type="button"
+                role="tab"
+              >
+                Versi Deco82
+              </button>
+            </li>
+          </ul>
+
+          <div class="tab-content" id="pills-tabContent">
+            <div class="tab-pane fade show active" id="content-mooncute" role="tabpanel">
+              <div class="glass-card p-4 text-center">
+                <img src="mooncute_x_deco82_idul_fitri_1447h.png" class="avatar-img mb-4" alt="Versi Mooncute" />
+                <div class="text-start px-3">
+                  <h4 class="fw-bold text-warning">#VODL Edition</h4>
+                  <p>
+                    Avatar spesial untuk <strong>Mooncute</strong> dengan fokus pada aliansi Vortex Of The Devil.
+                    Menampilkan nuansa Surabaya yang anggun dan religius.
+                  </p>
+                  <ul class="small">
+                    <li>Karakter: Cewek berhijab anggun & Cowok berpakaian muslim.</li>
+                    <li>Aktivitas: Tradisi merangkai ketupat di malam takbiran.</li>
+                  </ul>
+                </div>
+                <a href="mooncute_x_deco82_idul_fitri_1447h.png" download class="btn btn-download w-100 py-3 mt-3"
+                  >Download HD Version</a
+                >
+              </div>
+            </div>
+
+            <div class="tab-pane fade" id="content-deco" role="tabpanel">
+              <div class="glass-card p-4 text-center">
+                <img src="deco82_x_mooncute_idul_fitri_1447h.png" class="avatar-img mb-4" alt="Versi Deco82" />
+                <div class="text-start px-3">
+                  <h4 class="fw-bold text-warning">#FYDL Edition</h4>
+                  <p>
+                    Avatar spesial untuk <strong>Deco82</strong> dengan lencana Fiery Devil. Dirancang khusus untuk
+                    menonjolkan profil Web Developer asal Tangerang.
+                  </p>
+                  <ul class="small">
+                    <li>Karakter: Cowok berwibawa dengan kacamata teknis & Cewek berhijab.</li>
+                    <li>Simbol: Motor touring (hobi Deco82) dan elemen keberuntungan.</li>
+                  </ul>
+                </div>
+                <a href="deco82_x_mooncute_idul_fitri_1447h.png" download class="btn btn-download w-100 py-3 mt-3"
+                  >Download HD Version</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="text-center py-4">
+      <p class="small opacity-75">© 2026 Aji Wijayono | Built with ❤️ for Mooncute</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
